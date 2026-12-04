@@ -507,3 +507,32 @@
     <option value="yellow-gold">Yellow gold</option>
   </select>
 </div>
+
+
+<h3 class="ecl-u-type-heading-3">Empty multiple select (v5.5.0)</h3>
+<div class="ecl-form-group ecl-u-mb-l">
+  <label class="ecl-form-label" for="select-empty-multiple">No options available</label>
+  <div class="ecl-select__container ecl-select__container--m">
+    <select
+      class="ecl-select"
+      multiple
+      data-ecl-auto-init="Select"
+      data-ecl-select-multiple
+      data-ecl-select-nb-options="Options found:"
+      data-ecl-select-default="Choose options"
+      data-ecl-select-clear-all="Clear all"
+      data-ecl-select-close="Apply"
+      data-ecl-select-counter="Selected:"
+      id="select-empty-multiple"
+      name="empty-options"
+    ></select>
+    <div class="ecl-select__icon">
+      <button class="ecl-button ecl-button--tertiary ecl-button--icon-only" tabindex="-1" type="button">
+        <span class="ecl-button__container">
+          <span class="ecl-button__label" data-ecl-label="true">Toggle dropdown</span>
+          <span aria-hidden="true" class="wt-icon-phosphor--caret-down ecl-icon ecl-icon--xs ecl-button__icon ecl-icon-phosphor--caret-down"></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</div>

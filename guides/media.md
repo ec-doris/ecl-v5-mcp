@@ -1,9 +1,9 @@
-# ECL Media Utilities (EC preset, v5.4.0)
+# ECL Media Utilities (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The v5.4.0 release changes the
-media package metadata and its grid dependency from the earlier v5.0.1
-evidence, but the media Sass, story and EC showcase contract remain unchanged.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The media package metadata and grid
+dependency are current; the media Sass, story and EC showcase contract remain
+unchanged.
 
 Media utilities provide fixed width/height tokens, four aspect-ratio wrappers,
 and background-image controls. They can be used with images, embeds, or ordinary
@@ -21,8 +21,8 @@ Call `guide("assets")` for the complete asset setup. The supplied EC build also
 contains these rules in `ecl-ec.css` and `ecl-ec-print.css`. No JavaScript is
 required.
 
-When compiling from Sass, use the v5.4.0 `@ecl/utility-media` package; its
-entry point is `media.scss` and it depends on `@ecl/grid` v5.4.0 for
+When compiling from Sass, use the v5.5.0 `@ecl/utility-media` package; its
+entry point is `media.scss` and it depends on `@ecl/grid` v5.5.0 for
 breakpoints.
 
 ## Fixed media sizes
@@ -78,7 +78,7 @@ The breakpoint infix comes before the size token. For example:
 ```
 
 Use ECL breakpoint names `s`, `m`, `l`, and `xl`; `md` and `lg` forms do not
-exist in the v5.4.0 CSS. The pinned EC website showcase source still contains
+exist in the v5.5.0 CSS. The pinned EC website showcase source still contains
 `md`/`lg` examples in this section; those examples do not match the generated
 selectors and are intentionally corrected here.
 
@@ -190,7 +190,7 @@ accessible description or content elsewhere.
   ratio wrapper's `display`, direct-iframe rules, and a few positioning rules.
 - Ratios and background controls have no responsive variants; only fixed media
   sizes are generated per breakpoint.
-- The compiled v5.4.0 bundle contains 30 size classes, four ratio wrapper classes,
+- The compiled v5.5.0 bundle contains 30 size classes, four ratio wrapper classes,
   `ecl-u-media-content`, and 16 background classes.
 - These utilities do not set `object-fit`, `object-position`, an image source,
   loading behavior, captions, or accessible names.

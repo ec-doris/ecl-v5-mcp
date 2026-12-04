@@ -93,21 +93,30 @@ async function getSkill(id) {
 // using a broad filename prefix. Prefix matching makes `file` include
 // `file-upload` and exposes the legacy EU footer through the EC `site-footer`
 // family. The families below mirror the helper Twig files shipped for the
-// pinned EC release. Retired legacy files remain on disk for traceability but
-// are not advertised or returned as part of an active EC family.
+// pinned EC release. Retired translation templates remain on disk for
+// traceability but are excluded from active families and direct lookups.
+const retiredTemplateFiles = new Set([
+  "file-translation-item.html.twig",
+  "file-translations.html.twig",
+]);
 const templateFamilies = {
   carousel: ["carousel.html.twig", "slider-pager.html.twig"],
+  "animated-numbers": ["animated-numbers.html.twig", "source.html.twig"],
+  blockquote: ["blockquote.html.twig", "source.html.twig"],
   "category-filter": [
     "category-filter.html.twig",
     "category-filter-items.html.twig",
   ],
   checkbox: ["checkbox-group.html.twig", "checkbox-item.html.twig"],
+  "description-list": ["description-list.html.twig", "popover.html.twig"],
   file: ["file.html.twig"],
   "file-upload": ["file-upload.html.twig", "file-upload-status.html.twig"],
+  "fact-figures": ["fact-figures.html.twig", "source.html.twig"],
   gallery: [
     "gallery.html.twig",
     "gallery-item.html.twig",
     "gallery-overlay.html.twig",
+    "slider-pager.html.twig",
   ],
   "highlighted-search": ["highlighted-search.html.twig"],
   "list-illustration": [
@@ -125,7 +134,7 @@ const templateFamilies = {
     "navigation-list-item.html.twig",
   ],
   "page-header": ["page-header.html.twig", "page-header-expandable.html.twig"],
-  quiz: ["quiz.html.twig", "quiz-card.html.twig"],
+  quiz: ["quiz.html.twig", "quiz-card.html.twig", "slider-pager.html.twig"],
   radio: ["radio-group.html.twig", "radio-button.html.twig"],
   "site-footer": [
     "site-footer-ec.html.twig",
@@ -140,19 +149,23 @@ const templateFamilies = {
     "story-card-card.html.twig",
     "slider-pager.html.twig",
   ],
+  "news-ticker": ["news-ticker.html.twig", "slider-pager.html.twig"],
+  tabs: ["tabs.html.twig", "slider-pager.html.twig"],
   tag: ["tag.html.twig", "tag-set.html.twig"],
   timeline: ["timeline.html.twig", "timeline-set.html.twig"],
 };
 
 function getTemplateFiles(componentId, files) {
   const family = templateFamilies[componentId] || [`${componentId}.html.twig`];
-  return family.filter((file) => files.includes(file));
+  return family.filter(
+    (file) => files.includes(file) && !retiredTemplateFiles.has(file),
+  );
 }
 
 const server = new McpServer(
   {
     name: "ecl-v5-server",
-    version: "5.4.0",
+    version: "5.5.0",
   },
   {
     instructions:

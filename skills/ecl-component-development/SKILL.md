@@ -2,7 +2,7 @@
 name: ecl-component-development
 description: Build reusable local European Commission ECL components and pages by using this MCP server's live HTML, Twig, starter template, assets, guides, and implementation contracts. Use for ECL/EC work in HTML, Twig, Blade, Vue, or another project framework; do not use for unrelated design systems.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # ECL Component Development
@@ -28,6 +28,8 @@ tools are available:
 3. Call `guide` for the focused topic, `component` for rendered HTML examples,
    and `component_template` for every Twig file in the component family.
 4. Use `starter_template` and `guide("assets")` for a new standalone EC page.
+5. Check `guide("component-updates")` when adapting markup across ECL releases;
+   it records the version-specific component changes in this server.
 
 When the host supports MCP resources, the equivalent read-only URIs are:
 

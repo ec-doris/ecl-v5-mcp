@@ -1,160 +1,61 @@
-<!-- Link tag -->
-<a href="/example" class="ecl-tag">Link tag</a>
+<!-- Default link tag: v5.5.0 output wraps the label. -->
+<a class="ecl-tag" href="/example">
+  <span class="ecl-tag__label">News</span>
+</a>
 
-<!-- External link tag with nowrap and extension hooks -->
-<a
-  href="/example"
-  class="ecl-tag ecl-tag--nowrap custom-tag-link"
-  data-test="tag-link"
-  data-selected
->
-  Link tag with external icon
+<!-- Optional icon before the label. -->
+<a class="ecl-tag" href="/example">
   <span
-    class="wt-icon-phosphor--arrow-square-out ecl-icon ecl-icon--2xs ecl-tag__icon ecl-tag__icon--external ecl-icon-phosphor--arrow-square-out"
     aria-hidden="true"
+    class="wt-icon-phosphor--star ecl-icon ecl-icon--xs ecl-tag__icon ecl-tag__icon--before ecl-icon-phosphor--star"
+  ></span>
+  <span class="ecl-tag__label">Policy update</span>
+</a>
+
+<!-- External link icon after the label. -->
+<a class="ecl-tag" href="/example">
+  <span class="ecl-tag__label">External resource</span>
+  <span
+    aria-hidden="true"
+    class="wt-icon-phosphor--arrow-square-out ecl-icon ecl-icon--2xs ecl-tag__icon ecl-tag__icon--external ecl-icon-phosphor--arrow-square-out"
   ></span>
 </a>
 
-<!-- Removable tag -->
+<!-- Removable tag. -->
 <button type="button" class="ecl-tag ecl-tag--removable">
-  Removable tag
+  <span class="ecl-tag__label">Active filter</span>
   <span class="ecl-tag__icon">
     <span
-      class="wt-icon-phosphor--x-circle ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x-circle"
+      class="wt-icon-phosphor--x ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x"
       role="img"
       aria-hidden="false"
-      title="Dismiss"
+      title="Remove filter"
     ></span>
   </span>
 </button>
 
-<!-- Removable tag with a decorative close icon when no aria label is supplied -->
-<button type="button" class="ecl-tag ecl-tag--removable">
-  Removable tag without title
+<!-- Disabled removable tag. -->
+<button type="button" class="ecl-tag ecl-tag--removable" disabled>
+  <span class="ecl-tag__label">Unavailable filter</span>
   <span class="ecl-tag__icon">
     <span
-      class="wt-icon-phosphor--x-circle ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x-circle"
+      class="wt-icon-phosphor--x ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x"
       aria-hidden="true"
     ></span>
   </span>
 </button>
 
-<!-- Tag set: preserve the official snapshot's mixed-item contract; production
-     sets should use one interaction model consistently. -->
-<ul class="ecl-tag-set custom-tag-set" data-test="tag-set" data-filtered>
+<!-- Link and removable items in a tag set. -->
+<ul class="ecl-tag-set">
   <li class="ecl-tag-set__item">
-    <a href="/example" class="ecl-tag">Link tag</a>
+    <a class="ecl-tag" href="/funding"><span class="ecl-tag__label">Funding</span></a>
   </li>
   <li class="ecl-tag-set__item">
     <button type="button" class="ecl-tag ecl-tag--removable">
-      Removable tag
+      <span class="ecl-tag__label">Environment</span>
       <span class="ecl-tag__icon">
-        <span
-          class="wt-icon-phosphor--x-circle ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x-circle"
-          role="img"
-          aria-hidden="false"
-          title="Dismiss"
-        ></span>
-      </span>
-    </button>
-  </li>
-  <li class="ecl-tag-set__item">
-    <button type="button" class="ecl-tag ecl-tag--removable">
-      Another removable tag
-      <span class="ecl-tag__icon">
-        <span
-          class="wt-icon-phosphor--x-circle ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x-circle"
-          role="img"
-          aria-hidden="false"
-          title="Dismiss"
-        ></span>
-      </span>
-    </button>
-  </li>
-  <li class="ecl-tag-set__item">
-    <a href="/example" class="ecl-tag">Another link tag</a>
-  </li>
-</ul>
-
-<!-- Link-only tag set -->
-<ul class="ecl-tag-set">
-  <li class="ecl-tag-set__item">
-    <a href="/example" class="ecl-tag">Policy</a>
-  </li>
-  <li class="ecl-tag-set__item">
-    <a href="/example" class="ecl-tag">Funding</a>
-  </li>
-</ul>
-
-<!-- Removable-only tag set with propagated and overridden color modes -->
-<ul class="ecl-tag-set">
-  <li class="ecl-tag-set__item">
-    <button
-      type="button"
-      class="ecl-tag ecl-color-mode--blue ecl-tag--removable"
-    >
-      Blue propagated tag
-      <span class="ecl-tag__icon">
-        <span
-          class="wt-icon-phosphor--x-circle ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x-circle"
-          role="img"
-          aria-hidden="false"
-          title="Dismiss"
-        ></span>
-      </span>
-    </button>
-  </li>
-  <li class="ecl-tag-set__item">
-    <button
-      type="button"
-      class="ecl-tag ecl-color-mode--green ecl-tag--removable"
-    >
-      Green override tag
-      <span class="ecl-tag__icon">
-        <span
-          class="wt-icon-phosphor--x-circle ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x-circle"
-          role="img"
-          aria-hidden="false"
-          title="Dismiss"
-        ></span>
+        <span class="wt-icon-phosphor--x ecl-icon ecl-icon--xs ecl-tag__icon-close ecl-icon-phosphor--x" role="img" aria-hidden="false" title="Remove filter"></span>
       </span>
     </button>
   </li>
 </ul>
-
-<!-- Empty tag set edge contract: tagged Twig emits no root when items is empty -->
-
-<!-- Compact EC color mode coverage -->
-<a href="/example" class="ecl-tag ecl-color-mode--blue">Blue tag</a>
-<a href="/example" class="ecl-tag ecl-color-mode--blue-electric">
-  Blue electric tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--blue-navy">Blue navy tag</a>
-<a href="/example" class="ecl-tag ecl-color-mode--blue-ocean">
-  Blue ocean tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--green">Green tag</a>
-<a href="/example" class="ecl-tag ecl-color-mode--green-dark">
-  Green dark tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--green-lemon">
-  Green lemon tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--green-pine">
-  Green pine tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--orange">Orange tag</a>
-<a href="/example" class="ecl-tag ecl-color-mode--purple">Purple tag</a>
-<a href="/example" class="ecl-tag ecl-color-mode--purple-violet">
-  Purple violet tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--red-crayola">
-  Red crayola tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--red-tomato">
-  Red tomato tag
-</a>
-<a href="/example" class="ecl-tag ecl-color-mode--warm-grey"> Warm grey tag </a>
-<a href="/example" class="ecl-tag ecl-color-mode--yellow-gold">
-  Yellow gold tag
-</a>

@@ -1,9 +1,8 @@
-# ECL Z-index Utilities (EC preset, v5.4.0)
+# ECL Z-index Utilities (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The v5.4.0 release changes the
-z-index package metadata from the earlier v5.0.1 evidence, but the EC map,
-Sass source, story and usage contract remain unchanged.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The EC z-index package is current;
+its map, Sass source, story and usage contract remain unchanged.
 
 The EC preset provides six non-responsive stacking-order utilities. They set
 only `z-index` and do not establish positioning. Whether the value participates
@@ -22,7 +21,7 @@ Call `guide("assets")` for the complete asset setup. These rules are not in
 `ecl-ec.css` and are also present in `ecl-ec-print.css`. No JavaScript or color
 mode stylesheet is required.
 
-When compiling Sass, use the v5.4.0 `@ecl/utility-z-index` package and its
+When compiling Sass, use the v5.5.0 `@ecl/utility-z-index` package and its
 `z-index.scss` entry point with the EC theme.
 
 ## Exact EC classes
@@ -36,7 +35,7 @@ When compiling Sass, use the v5.4.0 `@ecl/utility-z-index` package and its
 | `ecl-u-z-overlay`    | `z-index: 100 !important`  | Overlay-layer content              |
 | `ecl-u-z-max`        | `z-index: 9999 !important` | Exceptional always-on-top content  |
 
-The compiled v5.4.0 EC assets contain no `ecl-u-z-auto` or
+The compiled v5.5.0 EC assets contain no `ecl-u-z-auto` or
 `ecl-u-z-zero` classes. The shared utility README is stale for the EC theme: it
 also says modal is 20 and omits overlay, while the EC theme and compiled CSS use
 the table above. To reset a utility, remove it; use a project rule if an

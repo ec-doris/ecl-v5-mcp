@@ -1,11 +1,11 @@
-# ECL Icons (EC preset, v5.4.0)
+# ECL Icons (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The `@ecl/icon` Twig markup
-contract remains stable, while v5.4.0 updates icon color styling to use the CSS
-`color` property and publishes a separate
-Phosphor icon inventory. The standard, network, and flag inventories remain
-available from `@ecl/resources-icons` alongside that new list.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The `@ecl/icon` Twig markup
+contract remains stable. In v5.4.0, icon color styling moved to the CSS `color`
+property and ECL published a separate Phosphor icon inventory; v5.5.0 retains
+that contract. The standard, network, and flag inventories remain available
+from `@ecl/resources-icons` alongside the Phosphor list.
 
 ECL icons are WebTools-rendered glyphs styled and sized by ECL. Their markup is
 a `<span>` containing a WebTools icon class, the ECL base and size classes, and
@@ -49,11 +49,11 @@ For reusable examples from this MCP server, call the real `component` tool with
 }
 ```
 
-When compiling ECL packages, the Twig component is `@ecl/icon` v5.4.0 and the
-icon name inventories are published by `@ecl/resources-icons` v5.4.0. The
+When compiling ECL packages, the Twig component is `@ecl/icon` v5.5.0 and the
+icon name inventories are published by `@ecl/resources-icons` v5.5.0. The
 tagged resource inventories contain 115 standard names, 29 network names,
 28 EU-member flag entries, and a 28-name Phosphor list; the lists below mirror
-the v5.4.0 files.
+the v5.5.0 files.
 
 ## Standard icon markup
 
@@ -171,7 +171,7 @@ For an icon-only control, name the control and keep the glyph hidden:
 </button>
 ```
 
-When a standalone icon itself must be exposed as an image, the v5.4.0 Twig
+When a standalone icon itself must be exposed as an image, the v5.5.0 Twig
 component uses `aria-hidden="false"`, `role="img"`, and a `title` attribute:
 
 ```html
@@ -191,7 +191,7 @@ semantics. Prefer visible text or an accessible name on the containing control
 where possible. `as_image` without a title only changes `aria-hidden`; provide
 an explicit role and accessible title when complete image semantics are needed.
 The documented `title_id` and `description_id` inputs are not emitted by the
-v5.4.0 Twig template, so do not rely on them for relationships.
+v5.5.0 Twig template, so do not rely on them for relationships.
 
 ## Standard icons
 
@@ -230,7 +230,7 @@ v5.4.0 Twig template, so do not rely on them for relationships.
 
 ## Phosphor icons
 
-The 5.4.0 `list-phosphor.json` inventory provides these names for the
+The 5.5.0 `list-phosphor.json` inventory provides these names for the
 `wt-icon-phosphor--{name}` WebTools family:
 
 | Icon 1               | Icon 2              | Icon 3            | Icon 4              |

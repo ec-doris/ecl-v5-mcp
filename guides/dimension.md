@@ -1,9 +1,8 @@
-# ECL Dimension Utilities (EC preset, v5.4.0)
+# ECL Dimension Utilities (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The target release changes the
-utility package metadata from the earlier v5.0.1 evidence but does not change
-the dimension Sass contract.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The dimension utility package is
+current; its Sass contract is unchanged.
 
 Dimension utilities provide eight classes for `width`, `height`, `max-height`,
 and ECL's shared max-width token. All declarations use `!important`.
@@ -29,7 +28,7 @@ When compiling from Sass packages, load the standalone entry point:
 @use "@ecl/utility-dimension/dimension";
 ```
 
-ECL v5.4.0 provides no responsive or breakpoint variants of these classes.
+ECL v5.5.0 provides no responsive or breakpoint variants of these classes.
 
 ## Exact class contract
 
@@ -200,7 +199,7 @@ For an arbitrary image, explicitly connect `max-width` to the token:
 />
 ```
 
-The upstream v5.4.0 Storybook demonstration uses this same
+The upstream v5.5.0 Storybook demonstration uses this same
 `max-width: var(--max-w)` connection. Without it, the max-width utility class
 alone would only define an otherwise unused custom property on the image.
 

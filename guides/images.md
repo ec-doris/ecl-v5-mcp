@@ -1,8 +1,8 @@
-# ECL EC image guidance (v5.4.0)
+# ECL EC image guidance (v5.5.0)
 
 The pinned EC guideline at `src/website/src/pages/ec/guidelines/images/index.md`
 is content guidance, not a replacement for the media components. The target is
-ECL v5.4.0 at commit `450b1a049a5a604b43fe3bab3b4050485e7c8bd9`.
+ECL v5.5.0 at commit `c4da3a6efcd202b28da6714d7fac95bd21f25a4a`.
 
 ## Choose an image for a reason
 

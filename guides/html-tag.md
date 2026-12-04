@@ -1,13 +1,13 @@
-# ECL EC HTML-tag styling (v5.4.0)
+# ECL EC HTML-tag styling (v5.5.0)
 
 HTML-tag styling is an optional edge-case preset feature, not the default MCP
 asset set. The pinned source is `src/utilities/html-tag/` together with
 `src/presets/ec/src/ec-default.scss` and `ec-default-print.scss` at commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`.
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`.
 
 ## Contract
 
-Obtain both optional files from the v5.4.0 EC distribution:
+Obtain both optional files from the v5.5.0 EC distribution:
 
 ```text
 ecl-ec-default.css

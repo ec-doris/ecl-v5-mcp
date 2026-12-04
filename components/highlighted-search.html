@@ -1,132 +1,113 @@
-<!-- Default EC highlighted search: labelled search form, helper text and suggestions. -->
+<!-- v5.5.0 highlighted search: search_fields, helper text, relative widths, and suggestions. -->
 <div class="ecl-container">
-  <div class="ecl-highlighted-search ecl-color-mode--default">
+  <div class="ecl-highlighted-search ecl-highlighted-search--dark">
     <div class="ecl-highlighted-search__content">
-      <div class="ecl-highlighted-search__title" id="highlighted-search-title">
-        Find your next role
+      <div class="ecl-highlighted-search__info">
+        <div class="ecl-highlighted-search__title" id="highlighted-search-title">Find your next role</div>
+        <div class="ecl-highlighted-search__description ecl-content-color">
+          Discover job opportunities in the EU institutions
+        </div>
       </div>
-      <div class="ecl-highlighted-search__description ecl-content-color">
-        Discover job opportunities in the EU institutions
-      </div>
-      <form
-        class="ecl-highlighted-search__form"
-        role="search"
-        aria-labelledby="highlighted-search-title"
-        method="GET"
-        action="/example"
-      >
+      <form class="ecl-highlighted-search__form" role="search" aria-labelledby="highlighted-search-title" method="GET" action="/positions">
         <div class="ecl-highlighted-search__form-content">
-          <span
-            aria-hidden="true"
-            class="wt-icon-phosphor--magnifying-glass ecl-icon ecl-icon--m ecl-highlighted-search__form-icon ecl-icon-phosphor--magnifying-glass"
-            data-ecl-icon
-          ></span>
-          <div class="ecl-form-group ecl-highlighted-search__form-group">
-            <label
-              class="ecl-form-label-wrapper"
-              for="highlighted-search-input-id"
-              id="highlighted-search-input-id-label"
-            >
-              <span class="ecl-form-label ecl-form-label--hidden">Search</span>
-            </label>
-            <input
-              class="ecl-text-input ecl-text-input--l ecl-highlighted-search__form-input"
-              id="highlighted-search-input-id"
-              name="highlighted-search-input-name"
-              type="search"
-              aria-describedby="highlighted-search-helper"
-            />
-          </div>
-          <button
-            class="ecl-button ecl-button--primary ecl-button--m ecl-button--highlight ecl-highlighted-search__form-button"
-            type="submit"
+          <div
+            class="ecl-highlighted-search__fields"
+            style="--ecl-highlighted-search-columns: minmax(0, 2fr) minmax(0, 1fr)"
           >
+            <div class="ecl-highlighted-search__field ecl-highlighted-search__field--text">
+              <span
+                aria-hidden="true"
+                class="wt-icon-phosphor--magnifying-glass ecl-icon ecl-icon--m ecl-highlighted-search__form-icon ecl-icon-phosphor--magnifying-glass"
+              ></span>
+              <div class="ecl-form-group ecl-highlighted-search__form-group">
+                <label class="ecl-form-label-wrapper" for="highlighted-search-keywords" id="highlighted-search-keywords-label">
+                  <span class="ecl-form-label">Search keywords</span>
+                </label>
+                <div class="ecl-help-block" id="highlighted-search-keywords-helper">
+                  e.g. full time, designer, writer
+                </div>
+                <input
+                  aria-describedby="highlighted-search-keywords-helper"
+                  class="ecl-text-input ecl-text-input--l ecl-highlighted-search__form-input"
+                  id="highlighted-search-keywords"
+                  name="keywords"
+                  type="search"
+                />
+              </div>
+            </div>
+            <div class="ecl-highlighted-search__field ecl-highlighted-search__field--select">
+              <div class="ecl-form-group ecl-highlighted-search__form-group">
+                <label class="ecl-form-label-wrapper" for="highlighted-search-country" id="highlighted-search-country-label">
+                  <span class="ecl-form-label">Select country</span>
+                </label>
+                <div class="ecl-select__container ecl-select__container--m">
+                  <select
+                    class="ecl-select ecl-highlighted-search__form-select"
+                    id="highlighted-search-country"
+                    name="country"
+                    data-ecl-auto-init="Select"
+                  >
+                    <option value="" selected disabled>Choose a country</option>
+                    <option value="be">Belgium</option>
+                    <option value="fr">France</option>
+                    <option value="lu">Luxembourg</option>
+                  </select>
+                  <div class="ecl-select__icon">
+                    <button class="ecl-button ecl-button--tertiary ecl-button--icon-only" tabindex="-1" type="button">
+                      <span class="ecl-button__container">
+                        <span class="ecl-button__label" data-ecl-label="true">Toggle dropdown</span>
+                        <span
+                          aria-hidden="true"
+                          class="wt-icon-phosphor--caret-down ecl-icon ecl-icon--xs ecl-button__icon ecl-icon-phosphor--caret-down"
+                        ></span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="ecl-button ecl-button--primary ecl-button--m ecl-button--highlight-inverted ecl-highlighted-search__form-button" type="submit">
             Search
           </button>
         </div>
-        <div
-          class="ecl-highlighted-search__form-helper"
-          id="highlighted-search-helper"
-        >
-          e.g. full time, designer, writer
-        </div>
       </form>
       <div class="ecl-highlighted-search__suggestion">
-        <span
-          class="ecl-highlighted-search__suggestion-label"
-          id="highlighted-search-suggestion-label"
-        >
-          Or explore:
-        </span>
-        <ul
-          class="ecl-tag-set ecl-highlighted-search__suggestion-list"
-          aria-labelledby="highlighted-search-suggestion-label"
-        >
-          <li class="ecl-tag-set__item">
-            <a class="ecl-tag" href="/example">Traineeships</a>
-          </li>
-          <li class="ecl-tag-set__item">
-            <a class="ecl-tag" href="/example">IT &amp; Digital</a>
-          </li>
-          <li class="ecl-tag-set__item">
-            <a class="ecl-tag" href="/example">Policy &amp; Law</a>
-          </li>
-          <li class="ecl-tag-set__item">
-            <a class="ecl-tag" href="/example">Translation</a>
-          </li>
-          <li class="ecl-tag-set__item">
-            <a class="ecl-tag" href="/example">Communication</a>
-          </li>
-          <li class="ecl-tag-set__item">
-            <a class="ecl-tag" href="/example">Finance &amp; Economics</a>
-          </li>
+        <span class="ecl-highlighted-search__suggestion-label">Or explore:</span>
+        <ul class="ecl-tag-set ecl-highlighted-search__suggestion-list">
+          <li class="ecl-tag-set__item"><a class="ecl-tag" href="/traineeships"><span class="ecl-tag__label">Traineeships</span></a></li>
+          <li class="ecl-tag-set__item"><a class="ecl-tag" href="/digital"><span class="ecl-tag__label">IT &amp; Digital</span></a></li>
+          <li class="ecl-tag-set__item"><a class="ecl-tag" href="/policy"><span class="ecl-tag__label">Policy &amp; Law</span></a></li>
         </ul>
       </div>
     </div>
   </div>
 </div>
 
-<!-- Search without suggestions: the form contract also supports a custom action. -->
-<div class="ecl-container ecl-u-mt-2xl">
-  <div class="ecl-highlighted-search ecl-color-mode--blue">
+<!-- Light background, left alignment, and full-width layout. -->
+<div class="ecl-highlighted-search ecl-highlighted-search--light ecl-highlighted-search--hleft ecl-highlighted-search--full-width">
+  <div class="ecl-container">
     <div class="ecl-highlighted-search__content">
-      <div class="ecl-highlighted-search__title" id="highlighted-search-simple-title">
-        Search EU legislation
+      <div class="ecl-highlighted-search__info">
+        <div class="ecl-highlighted-search__title" id="legislation-search-title">Search EU legislation</div>
       </div>
-      <form
-        class="ecl-highlighted-search__form"
-        role="search"
-        aria-labelledby="highlighted-search-simple-title"
-        method="POST"
-        action="/search"
-      >
+      <form class="ecl-highlighted-search__form" role="search" aria-labelledby="legislation-search-title" method="POST" action="/search">
         <div class="ecl-highlighted-search__form-content">
-          <span
-            aria-hidden="true"
-            class="wt-icon-phosphor--magnifying-glass ecl-icon ecl-icon--m ecl-highlighted-search__form-icon ecl-icon-phosphor--magnifying-glass"
-            data-ecl-icon
-          ></span>
-          <div class="ecl-form-group ecl-highlighted-search__form-group">
-            <label
-              class="ecl-form-label-wrapper"
-              for="highlighted-search-simple-input"
-              id="highlighted-search-simple-input-label"
-            >
-              <span class="ecl-form-label ecl-form-label--hidden">Search</span>
-            </label>
-            <input
-              class="ecl-text-input ecl-text-input--l ecl-highlighted-search__form-input"
-              id="highlighted-search-simple-input"
-              name="query"
-              type="search"
-            />
+          <div class="ecl-highlighted-search__fields">
+            <div class="ecl-highlighted-search__field ecl-highlighted-search__field--text">
+              <span
+                aria-hidden="true"
+                class="wt-icon-phosphor--magnifying-glass ecl-icon ecl-icon--m ecl-highlighted-search__form-icon ecl-icon-phosphor--magnifying-glass"
+              ></span>
+              <div class="ecl-form-group ecl-highlighted-search__form-group">
+                <label class="ecl-form-label-wrapper" for="legislation-search-query" id="legislation-search-query-label">
+                  <span class="ecl-form-label ecl-form-label--hidden">Search keywords</span>
+                </label>
+                <input class="ecl-text-input ecl-text-input--l ecl-highlighted-search__form-input" id="legislation-search-query" name="query" type="search" />
+              </div>
+            </div>
           </div>
-          <button
-            class="ecl-button ecl-button--primary ecl-button--m ecl-button--highlight ecl-highlighted-search__form-button"
-            type="submit"
-          >
-            Search
-          </button>
+          <button class="ecl-button ecl-button--primary ecl-button--m ecl-button--highlight ecl-highlighted-search__form-button" type="submit">Search</button>
         </div>
       </form>
     </div>

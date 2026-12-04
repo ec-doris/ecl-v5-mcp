@@ -1,9 +1,9 @@
-# ECL Display Utilities (EC preset, v5.4.0)
+# ECL Display Utilities (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The target release updates the
-utility package and its `@ecl/grid` dependency from the earlier v5.0.1
-evidence; the display Sass contract and EC breakpoints remain unchanged.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The utility package and
+`@ecl/grid` dependency are current; the display Sass contract and EC breakpoints
+remain unchanged.
 
 Display utilities set an element's CSS `display` or `box-sizing` value. The EC
 preset supplies 47 classes: nine display values at each of five breakpoints,
@@ -107,7 +107,7 @@ With `content-box`, padding and borders are added outside the declared content
 size.
 
 The tagged Sass source declares `box-sizing: content-box` for
-`ecl-u-box-sizing-content`. In the minified v5.4.0 EC utility and print bundles
+`ecl-u-box-sizing-content`. In the minified v5.5.0 EC utility and print bundles
 this declaration is serialized as `box-sizing: initial`; that CSS initial value
 computes to `content-box`. Expect the serialized `initial` spelling when
 checking the supplied compiled assets.
@@ -125,6 +125,6 @@ checking the supplied compiled assets.
 - Utilities impose no component markup, ARIA attributes, IDs, or JavaScript
   hooks.
 - Display utilities do not add spacing, width, positioning, or alignment.
-- The tagged v5.4.0 Sass and compiled EC bundle include `grid`, even though the
-  v5.4.0 EC website usage list and display Storybook control omit it. This guide
+- The tagged v5.5.0 Sass and compiled EC bundle include `grid`, even though the
+  v5.5.0 EC website usage list and display Storybook control omit it. This guide
   documents the compiled class because it is present in the delivered asset.

@@ -1,9 +1,8 @@
-# ECL Grid (EC preset, v5.4.0)
+# ECL Grid (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The v5.4.0 release changes the
-`@ecl/grid` package metadata from the earlier v5.0.1 evidence, but the grid
-Sass, examples and EC usage contract remain unchanged.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The `@ecl/grid` package is current;
+its Sass, examples and EC usage contract remain unchanged.
 
 ECL uses an abridged, mobile-first 12-column Bootstrap-style grid. The public
 layout consists of a container, flex rows, responsive columns, optional logical
@@ -21,7 +20,7 @@ Call `guide("assets")` for the complete asset setup. Grid rules are in
 `ecl-ec.css`, not `ecl-ec-utilities.css`, and are also included in
 `ecl-ec-print.css`. No JavaScript is required.
 
-When compiling from Sass, use the v5.4.0 `@ecl/grid` package and its
+When compiling from Sass, use the v5.5.0 `@ecl/grid` package and its
 `grid.scss` entry point. The package exposes the same five EC breakpoints and
 12-column generation contract described below.
 
@@ -137,7 +136,7 @@ in left-to-right and right-to-left layouts.
 
 ## Push and pull
 
-ECL v5.4.0 also emits `push` and `pull` forms for values `0` through `12` at
+ECL v5.5.0 also emits `push` and `pull` forms for values `0` through `12` at
 every tier:
 
 ```text

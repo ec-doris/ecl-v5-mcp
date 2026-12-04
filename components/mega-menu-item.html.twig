@@ -293,16 +293,16 @@
             {% include '@ecl/mega-menu/mega-menu-item.html.twig' with {
                 see_all_label: child.see_all_label|default(''),
                 see_all: child.see_all|default(false),
-                third_level_aria_label: _third_level_aria_label,
+                third_level_aria_label: _third_level_aria_label, 
                 see_all_attributes: child.see_all_attributes|default([]),
                 sublink_id: _sublink_id|default(''),
                 item: {
-                  path: child.path,
+                  path: child.path, 
                   children: child.children,
                   level: 2,
                   info: child.info|default({}),
                   featured: child.featured|default({}),
-                },
+                },           
             } only %}
           {%- else -%}
             {% include '@ecl/link/link.html.twig' with {
@@ -359,7 +359,7 @@
             },
             extra_classes: _info.link.extra_classes|default('') ~ ' ecl-mega-menu__info-link',
             extra_attributes: _info.link.extra_attributes|default([])|merge([{
-              name: 'aria-describedby',
+              name: 'aria-describedby', 
               value: _info_title_id,
             }]),
           }) only %}

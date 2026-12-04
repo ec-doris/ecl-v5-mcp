@@ -1,7 +1,7 @@
-# ECL EC logos (v5.4.0)
+# ECL EC logos (v5.5.0)
 
 The pinned EC logo guideline is backed by `@ecl/resources-ec-logo` at
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. It provides muted logos and
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. It provides muted logos and
 standard EC logos in positive and negative variants for official EU languages
 and other supported languages.
 
@@ -22,10 +22,10 @@ src/positive/logo-ec--en.svg
 src/negative/logo-ec--en.svg
 ```
 
-The MCP bundles only the English positive and negative EC logos and the EC
-favicon pair needed by its starter. Other language logos remain obtainable from
-the same pinned release; copy the matching positive/negative files together
-when an application needs them.
+The MCP bundles the English positive and negative EC logos, both muted logo
+variants, and the EC favicon pair needed by its starter. Other language logos
+remain obtainable from the same pinned release; copy the matching
+positive/negative files together when an application needs them.
 
 Keep the logo as an image or link with a meaningful accessible name supplied by
 the surrounding page. Do not add the EC logo as an `apple-touch-icon` unless an

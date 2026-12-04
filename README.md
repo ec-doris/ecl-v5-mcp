@@ -1,13 +1,13 @@
 # ECL v5 MCP Server
 
 A Node.js MCP server that provides European Commission (EC) Europa Component
-Library examples, Twig templates, starter markup, v5.4.0 assets and focused
+Library examples, Twig templates, starter markup, v5.5.0 assets and focused
 implementation guides. Content is read from this checkout on every MCP request,
 so guide and example edits are visible without rebuilding the server.
 
-The ECL content target is v5.4.0 at commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`; the MCP package version is
-independent.
+The ECL content target is v5.5.0 at commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The MCP package version follows
+the bundled ECL release.
 
 ## Installation
 
@@ -54,8 +54,8 @@ Call `skill_list` and `skill_get` when the consuming agent needs the reusable EC
 implementation workflow. Then call `guide_list` and `components_list` first.
 Use `component` for rendered HTML examples, `component_template` for the exact
 available EC Twig family, and `starter_template` for a complete page shell. The
-guides cover the v5.4.0 assets, utilities, colours, icons, branding, images and
-runtime setup.
+guides cover the v5.5.0 component updates, assets, utilities, colours, icons,
+branding, images and runtime setup.
 
 The ECL skill is intended to be incorporated into the consuming project's own
 agent skills directory. It instructs an agent to build reusable local ECL

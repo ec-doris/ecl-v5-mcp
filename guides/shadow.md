@@ -1,9 +1,8 @@
-# ECL Shadow Utilities (EC preset, v5.4.0)
+# ECL Shadow Utilities (EC preset, v5.5.0)
 
-This guide is audited against the EC preset at v5.4.0, pinned to commit
-`450b1a049a5a604b43fe3bab3b4050485e7c8bd9`. The v5.4.0 release changes the
-shadow package metadata from the earlier v5.0.1 evidence, but the EC shadow
-source, theme values, print source and story behavior remain unchanged.
+This guide is audited against the EC preset at v5.5.0, pinned to commit
+`c4da3a6efcd202b28da6714d7fac95bd21f25a4a`. The EC shadow package is current;
+its source, theme values, print source and story behavior remain unchanged.
 
 The EC preset provides five drop-shadow elevations and one reset class. It does
 not provide responsive, inset, inner, or negative shadow utilities.
@@ -22,7 +21,7 @@ Call `guide("assets")` for the complete asset setup. The six utility rules are
 not in `ecl-ec.css`; they are also included in `ecl-ec-print.css`. No JavaScript
 is required.
 
-When compiling from Sass, use the v5.4.0 `@ecl/utility-shadow` package and its
+When compiling from Sass, use the v5.5.0 `@ecl/utility-shadow` package and its
 `shadow.scss` entry point. The EC theme supplies the six public drop-shadow
 values documented below; other themes can expose additional generic families.
 
@@ -68,7 +67,7 @@ CSS source order rather than HTML class order.
 
 ## Scope and limitations
 
-- EC v5.4.0 emits exactly these six non-responsive classes. Names such as
+- EC v5.5.0 emits exactly these six non-responsive classes. Names such as
   `ecl-u-shadow-inner-1`, `ecl-u-shadow-negative-1`, or
   `ecl-u-shadow-m-2` are not present in the EC assets.
 - The shared Sass utility can generate additional families when a theme defines

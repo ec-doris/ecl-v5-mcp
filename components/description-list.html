@@ -349,3 +349,70 @@
   <dd class="ecl-description-list__definition">Color mode sample</dd>
 </dl>
 </div>
+
+
+<h3 class="ecl-u-type-heading-3">Description list with hidden items in a popover (v5.5.0)</h3>
+<div
+  class="ecl-description-list"
+  data-ecl-description-list
+  data-ecl-description-list-more-label="Show more items"
+  data-ecl-description-list-visible-items="2"
+  data-ecl-auto-init="DescriptionList"
+>
+  <dl class="ecl-description-list__content">
+    <dt class="ecl-description-list__term">Publications</dt>
+    <dd class="ecl-description-list__definition ecl-description-list__definition--link">
+      <ul
+        class="ecl-description-list__definition-list"
+        data-ecl-description-list-collapsible
+        data-ecl-description-list-has-popover
+      >
+        <li class="ecl-description-list__definition-item">
+          <a class="ecl-link ecl-link--standalone" href="/publications/report-2026">Annual report 2026</a>
+        </li>
+        <li class="ecl-description-list__definition-item">
+          <a class="ecl-link ecl-link--standalone" href="/publications/statistics-2026">Statistics 2026</a>
+        </li>
+        <li class="ecl-description-list__definition-item">
+          <a class="ecl-link ecl-link--standalone" href="/publications/outlook-2026">Economic outlook 2026</a>
+        </li>
+        <li class="ecl-description-list__definition-item">
+          <a class="ecl-link ecl-link--standalone" href="/publications/monitor-2026">Policy monitor 2026</a>
+        </li>
+        <li class="ecl-description-list__see_more">
+          <div
+            class="ecl-popover ecl-description-list__popover"
+            data-ecl-auto-init="Popover"
+            data-ecl-description-list-popover
+          >
+            <button
+              aria-controls="publications-popover"
+              aria-expanded="false"
+              class="ecl-button ecl-button--tertiary ecl-popover__toggle ecl-link ecl-link--standalone"
+              data-ecl-popover-toggle
+              type="button"
+            >Show more items</button>
+            <div class="ecl-popover__container" hidden id="publications-popover">
+              <div class="ecl-popover__scrollable">
+                <button
+                  class="ecl-button ecl-button--tertiary ecl-button--s ecl-button--neutral ecl-popover__close ecl-button--icon-only"
+                  data-ecl-popover-close
+                  type="button"
+                >
+                  <span class="ecl-button__container">
+                    <span class="ecl-button__label" data-ecl-label="true">Close</span>
+                    <span
+                      aria-hidden="true"
+                      class="wt-icon-phosphor--x ecl-icon ecl-icon--m ecl-button__icon ecl-icon-phosphor--x"
+                    ></span>
+                  </span>
+                </button>
+                <div class="ecl-popover__content"></div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </dd>
+  </dl>
+</div>
